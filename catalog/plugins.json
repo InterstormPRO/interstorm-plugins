@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "source": "https://github.com/InterstormPRO/interstorm-plugins",
+  "generated_at": "2026-11-03T00:00:00Z",
+  "plugins": [
+    {
+      "name": "com.interstorm.checklist",
+      "display_name": "Checklist",
+      "description": "Adds named checklists with checkable items to tasks.",
+      "version": "0.2.13",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist/releases/download/v0.2.13/checklist-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist/releases/download/v0.2.13/checklist-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist/releases/download/v0.2.13/checklist-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist/releases/download/v0.2.13/checklist-plugin-manifest.tar.gz",
+        "mcp_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-checklist/releases/download/v0.2.13/checklist-mcp-dist.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.bdd",
+      "display_name": "BDD Scenarios",
+      "description": "Adds Given/When/Then BDD acceptance criteria to tasks.",
+      "version": "0.3.7",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-plugin-manifest.tar.gz",
+        "mcp_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-mcp-dist.tar.gz",
+        "skills_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-bdd/releases/download/v0.3.7/bdd-skills-bundle.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.github",
+      "display_name": "GitHub Integration",
+      "description": "GitHub provider for Interstorm PRO's Git integration: GitHub App or personal access token connections, repository access, credentials and webhooks.",
+      "version": "0.5.0",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-github",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-github/releases/download/v0.5.0/github-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-github/releases/download/v0.5.0/github-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-github/releases/download/v0.5.0/github-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.gitlab",
+      "display_name": "GitLab Integration",
+      "description": "GitLab provider for Interstorm PRO's Git integration: access-token identities, project access, credentials and webhooks.",
+      "version": "0.1.0",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-gitlab",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-gitlab/releases/download/v0.1.0/gitlab-backend-wasm.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-gitlab/releases/download/v0.1.0/gitlab-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-gitlab/releases/download/v0.1.0/gitlab-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.webhook",
+      "display_name": "Webhooks",
+      "description": "Sends HTTP webhooks to a URL of your choice when task activity happens in a project.",
+      "version": "0.2.1",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-webhook",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-webhook/releases/download/v0.2.1/webhook-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-webhook/releases/download/v0.2.1/webhook-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-webhook/releases/download/v0.2.1/webhook-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-webhook/releases/download/v0.2.1/webhook-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.time-logging",
+      "display_name": "Time Logging",
+      "description": "Lets project members manually log time spent on tasks (date, duration, note) and view per-member totals for a project.",
+      "version": "0.2.5",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging/releases/download/v0.2.5/time-logging-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging/releases/download/v0.2.5/time-logging-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging/releases/download/v0.2.5/time-logging-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging/releases/download/v0.2.5/time-logging-plugin-manifest.tar.gz",
+        "mcp_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-time-logging/releases/download/v0.2.5/time-logging-mcp-dist.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.smtp",
+      "display_name": "SMTP Email",
+      "description": "Sends transactional emails — new-account invites, task-assignment and mention notifications — over an admin-configured SMTP server.",
+      "version": "0.1.4",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-smtp",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-smtp/releases/download/v0.1.4/smtp-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-smtp/releases/download/v0.1.4/smtp-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-smtp/releases/download/v0.1.4/smtp-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-smtp/releases/download/v0.1.4/smtp-plugin-manifest.tar.gz"
+      }
+    },
+    {
+      "name": "com.interstorm.dashboard",
+      "display_name": "Dashboard",
+      "description": "Customizable panel-based dashboard builder (charts, tables, text) across the project dashboard page, the admin dashboard page, and a single dashboard per Integration-page view (backlog/sprint/timeline).",
+      "version": "0.4.2",
+      "repository_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard",
+      "artifacts": {
+        "backend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-backend-wasm.tar.gz",
+        "frontend_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-frontend-dist.tar.gz",
+        "migrations_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-migrations.tar.gz",
+        "manifest_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-plugin-manifest.tar.gz",
+        "mcp_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-mcp-dist.tar.gz",
+        "skills_tar_gz_url": "https://github.com/InterstormPRO/interstorm-plugin-dashboard/releases/download/v0.4.2/dashboard-skills-bundle.tar.gz"
+      }
+    }
+  ]
+}
